@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>검색결과</title>
+  </head>
+  <body>
+    <table>
+      <thead>
+        <th>Title</th>
+        <th>Company</th>
+        <th>Description</th>
+        <th>Link</th>
+      </thead>
+      <tbody>
+        {% for job in results %}
+        <tr>
+          <td>{{ job["title"] }}</td>
+          <td>{{ job["company_name"] }}</td>
+          <td>{{ job["description"] }}</td>
+          <td>{{ job["link"] }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </body>
+</html>
